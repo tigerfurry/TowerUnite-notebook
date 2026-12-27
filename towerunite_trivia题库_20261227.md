@@ -37,11 +37,37 @@
 - False
 
 
+### Q: "Cube", "Cube 2: Hypercube" and "Cube Zero" were directed by the same person.
+- **Correct Answer:** False
+- True
+
+
+### Q: "Decapods" are an order of ten-footed crustaceans.  Which of these are NOT decapods?
+- **Correct Answer:** Krill
+- Lobsters
+- Shrimp
+- Crabs
+
+
+### Q: "Doctor Jones", "Turn Back Time" and "Barbie Girl" were UK number ones for which Eurodance group?
+- **Correct Answer:** Aqua
+- Vengaboys
+- Eiffel 65
+- Sash!
+
+
 ### Q: "Doctor Who" star David Tennant performed in a rendition of which Shakespearean play?
 - **Correct Answer:** Hamlet
 - The Tempest
 - Othello
 - The Taming of the Shrew
+
+
+### Q: "Drink the Sea" is an album by which electronic music artist?
+- **Correct Answer:** The Glitch Mob
+- Avicii
+- XXYYXX
+- Flux Pavilion
 
 
 ### Q: "Elementary, my dear Watson" is a phrase that is never truly said within the Conan Doyle books of Sherlock Holmes.
@@ -73,6 +99,11 @@
 - Hello Moto [Motorola Ringtone]
 - Droid Ringtone
 - Microsoft Ringtone
+
+
+### Q: "Green Eggs and Ham" consists of only 50 different words.
+- **Correct Answer:** True
+- False
 
 
 ### Q: "Green Eggs And Ham" is a book by which author?
@@ -128,6 +159,16 @@
 - Elvis
 - Adele
 - Billy Joel
+
+
+### Q: "Metal Gear Solid 3: Snake Eater" takes place on Shadow Moses Island.
+- **Correct Answer:** False
+- True
+
+
+### Q: "Metal Gear Solid 3: Snake Eater" was released in 2004.
+- **Correct Answer:** True
+- False
 
 
 ### Q: "Minecraft" was released from beta in 2011 during a convention held in which city?
@@ -215,6 +256,13 @@
 - Kraftwerk
 
 
+### Q: "Some people call me the space cowboy" is the first line from what song?
+- **Correct Answer:** The Joker
+- Fandango
+- Take The Money and Run
+- Fly Like an Eagle
+
+
 ### Q: "Sonic the Hedgehog 2" originally was going to have a time travel system.
 - **Correct Answer:** True
 - False
@@ -246,6 +294,13 @@
 - 1987
 
 
+### Q: "The Big Bang Theory" was first theorized by a priest of what religious ideology?
+- **Correct Answer:** Catholic
+- Christian
+- Jewish
+- Islamic
+
+
 ### Q: "The Crucible" was written by William Shakespeare.
 - **Correct Answer:** False
 - True
@@ -268,6 +323,13 @@
 - The Island
 - Unthinkable
 - American Pie
+
+
+### Q: "The Genius" is the original and secondary name of which Wu-Tang Clan member?
+- **Correct Answer:** GZA
+- Ghostface Killah
+- Ol' Dirty Bastard
+- Raekwon the Chef
 
 
 ### Q: "The Potato Sack" was a collection of indie games released on Steam in 2011 as a promotion for which game?
@@ -585,6 +647,13 @@
 - Oliver Twist
 
 
+### Q: Abolitionist John Brown raided the arsenal in which Virginia Town?
+- **Correct Answer:** Harper's Ferry
+- Richmond
+- Harrisonburg
+- Martinsburg
+
+
 ### Q: About how many countries are there in the world?
 - **Correct Answer:** 200
 - 100
@@ -644,6 +713,13 @@
 - Loretta Martin
 - Molly Jones
 - Lady Madonna
+
+
+### Q: According to a song by Belinda Carlisle, Heaven is a place on what?
+- **Correct Answer:** Earth
+- Venus
+- Mars
+- Uranus
 
 
 ### Q: According to Algonquian folklore, how does one transform into a Wendigo?
@@ -708,6 +784,13 @@
 ### Q: According to Norse mythology, Loki is a mother.
 - **Correct Answer:** True
 - False
+
+
+### Q: According to Overwatch's lore, who was once a member of the Deadlock Gang?
+- **Correct Answer:** McCree
+- Roadhog
+- Soldier 76
+- Junkrat
 
 
 ### Q: According to scholarly estimates, what percentage of the world population at the time died due to Tamerlane's conquests?
@@ -1115,6 +1198,11 @@
 - Alien
 
 
+### Q: American rapper Dr. Dre actually has a Ph.D. doctorate.
+- **Correct Answer:** False
+- True
+
+
 ### Q: Amsterdam Centraal station is twinned with what station?
 - **Correct Answer:** London Liverpool Street
 - Frankfurt (Main) Hauptbahnhof
@@ -1132,6 +1220,11 @@
 ### Q: An Astronomical Unit is the distance between Earth and the Moon.
 - **Correct Answer:** False
 - True
+
+
+### Q: An atom contains a nucleus.
+- **Correct Answer:** True
+- False
 
 
 ### Q: An average human can go two weeks without water.
@@ -1183,12 +1276,22 @@
 - Pollen
 
 
+### Q: Ana was added as a new hero for the game Overwatch on July 19th, 2016.
+- **Correct Answer:** True
+- False
+
+
 ### Q: Anatomy considers the forms of macroscopic structures such as organs and organ systems.
 - **Correct Answer:** True
 - False
 
 
 ### Q: Ancient Greek and Roman sculptors often colored their statues.
+- **Correct Answer:** True
+- False
+
+
+### Q: Android versions are named in alphabetical order.
 - **Correct Answer:** True
 - False
 
@@ -1380,6 +1483,11 @@
 - UC Berkeley 
 
 
+### Q: ATP tennis hosted several tournaments on carpet court before being replaced to reduce injuries.
+- **Correct Answer:** True
+- False
+
+
 ### Q: Au on the Periodic Table refers to which element?
 - **Correct Answer:** Gold
 - Silver
@@ -1416,6 +1524,13 @@
 - Gasoline
 - Diesel
 - Nuclear
+
+
+### Q: Autosomal-dominant Compelling Helio-Ophthalmic Outburst syndrome is the need to do what when seeing the Sun?
+- **Correct Answer:** Sneeze
+- Cough
+- Yawn
+- Hiccup
 
 
 ### Q: Band Aid's 'Do They Know It's Christmas' was recorded to raise awareness of which issue in Ethiopia?
@@ -1530,11 +1645,21 @@
 - Nicaragua
 
 
+### Q: Big the Cat is a playable character in "Sonic Generations".
+- **Correct Answer:** False
+- True
+
+
 ### Q: Bikini Atoll is in which country?
 - **Correct Answer:** Marshall Islands
 - Fiji
 - Christmas Islands
 - Bahamas
+
+
+### Q: Bill Cipher in the show "Gravity Falls" is the good guy.
+- **Correct Answer:** False
+- True
 
 
 ### Q: Billy Herrington is from which US state?
@@ -1568,6 +1693,11 @@
 ### Q: Blue Danube was one of the musical pieces featured in Disney's 1940's film Fantasia.
 - **Correct Answer:** False
 - True
+
+
+### Q: BMW M GmbH is a subsidiary of BMW AG that focuses on car performance.
+- **Correct Answer:** True
+- False
 
 
 ### Q: Bob and Mike Bryan were well known brothers in which sport?
@@ -1732,6 +1862,13 @@
 ### Q: Canada was ceded to Britain under the terms of the 1763 Treaty of Paris.
 - **Correct Answer:** True
 - False
+
+
+### Q: Capcom's survival horror title Dead Rising, canonically starts on what day of September 2006?
+- **Correct Answer:** September 19th
+- September 21st
+- September 30th
+- September 14th
 
 
 ### Q: Carcassonne is based on which French town?
@@ -1970,6 +2107,11 @@
 - False
 
 
+### Q: Despite being seperated into multiple countries, The Scandinavian countries are unified by all having the same monarch.
+- **Correct Answer:** False
+- True
+
+
 ### Q: Deus Ex (2000) does not feature the World Trade Center because it was destroyed by terrorist attacks according to the game's plot.
 - **Correct Answer:** True
 - False
@@ -2063,6 +2205,11 @@
 ### Q: DragonForce's 'Through the Fire and Flames' is widely considered to be the hardest song in the Guitar Hero series.
 - **Correct Answer:** True
 - False
+
+
+### Q: Druid is a mage class in "Log Horizon".
+- **Correct Answer:** False
+- True
 
 
 ### Q: Dry ice is the solid form of what substance?
@@ -2293,6 +2440,13 @@
 - Scout
 
 
+### Q: Ellie Goulding's earliest album was named?
+- **Correct Answer:** Lights
+- Halcyon
+- Bright Lights
+- Halcyon Days
+
+
 ### Q: English new wave musician Gary Numan founded the video game development company Facepunch Studios in March 2009.
 - **Correct Answer:** False
 - True
@@ -2339,6 +2493,13 @@
 ### Q: Ewan McGregor did not know the name of the second prequel film of Star Wars during and after filming.
 - **Correct Answer:** True
 - False
+
+
+### Q: Excluding their instructor, how many members of Class VII are there in the game "Legend of Heroes: Trails of Cold Steel"?
+- **Correct Answer:** 9
+- 6
+- 10
+- 3
 
 
 ### Q: Fast food restaurant chains Carl's Jr. and Hardee's are owned by the same company.
@@ -2406,6 +2567,13 @@
 - False
 
 
+### Q: For the film "Raiders of The Lost Ark", what was Harrison Ford sick with during the filming of the Cairo chase?
+- **Correct Answer:** Dysentery
+- Anemia
+- Constipation
+- Acid Reflux 
+
+
 ### Q: For what reason would a spotted hyena "laugh"?
 - **Correct Answer:** Nervousness
 - Excitement
@@ -2437,7 +2605,24 @@
 - False
 
 
+### Q: Formula E is an auto racing series that uses hybrid electric race cars.
+- **Correct Answer:** False
+- True
+
+
 ### Q: Fortnite was originally intended to be a horror game.
+- **Correct Answer:** True
+- False
+
+
+### Q: Found in the Marvel Comics fictional universe, what is the name of the nearly indestructible metal that coats Wolverine's bones and claws?
+- **Correct Answer:** Adamantium
+- Titanium
+- Vibranium
+- Carbonadium
+
+
+### Q: Francis Bacon died from a fatal case of pneumonia while he was attempting to preserve meat by stuffing a chicken with snow.
 - **Correct Answer:** True
 - False
 
@@ -2478,6 +2663,13 @@
 - Tunis
 
 
+### Q: From the Meme Culture, which Mario game immerged "Weegee"?
+- **Correct Answer:** Mario is Missing! MS-DOS Version 
+- Mario is Missing! SNES Version
+- Mario is Missing! NES Version
+- Mario is Missing! MSX Version
+
+
 ### Q: From what show is the character "James Doakes"? 
 - **Correct Answer:** Dexter
 - Marvel's Daredevil
@@ -2490,6 +2682,13 @@
 - Shigeru Miyamoto's father in law
 - Satoru Iwata's plumber
 - The date (Mar 10) that Donkey Kong was released.
+
+
+### Q: From which album is the Gorillaz song, "On Melancholy Hill" featured in?
+- **Correct Answer:** Plastic Beach
+- Demon Days
+- Humanz
+- The Fall
 
 
 ### Q: From which country did the song "Gangnam Style" originate from?
@@ -2582,6 +2781,13 @@
 - Delta
 
 
+### Q: GoldenEye 007 on the Nintendo 64 was planned to allow you to play as all previous Bond actors, with the exception of who?
+- **Correct Answer:** George Lazenby
+- Roger Moore
+- Sean Connery
+- Timothy Dalton
+
+
 ### Q: Gordon Freeman is said to have burnt and destroyed what food in the break room microwave?
 - **Correct Answer:** Casserole
 - Sub Sandwich
@@ -2609,6 +2815,11 @@
 - Belgium
 - Germany
 - France
+
+
+### Q: Grand Theft Auto V is the fifteenth installment of the Grand Theft Auto series.
+- **Correct Answer:** True
+- False
 
 
 ### Q: Grand Theft Autumn/Where Is Your Boy is a song by which band?
@@ -2736,6 +2947,11 @@
 - Dolphin
 - Whale
 - Octopus
+
+
+### Q: Hippopotomonstrosesquippedaliophobia is the irrational fear of long words.
+- **Correct Answer:** True
+- False
 
 
 ### Q: Hockey player Wayne Gretzky was born in what Canadian province?
@@ -3340,6 +3556,13 @@
 - 16
 
 
+### Q: How many officially recognized dwarf planets in the solar system are named after Polynesian deities?
+- **Correct Answer:** 2
+- 0
+- 1
+- 5
+
+
 ### Q: How many paint and pastel versions of "The Scream" is Norwegian painter Edvard Munch believed to have produced?
 - **Correct Answer:** 4
 - 1
@@ -3394,6 +3617,13 @@
 - 9
 - 11
 - 10
+
+
+### Q: How many planets make up our Solar System?
+- **Correct Answer:** 8
+- 7
+- 9
+- 6
 
 
 ### Q: How many playable characters are there in Super Smash Bros. for Nintendo 3DS and Wii U?
@@ -3527,13 +3757,6 @@
 - 3
 - 6
 - 4
-
-
-### Q: How many sides does a heptagon have?
-- **Correct Answer:** 7
-- 5
-- 4
-- 9
 
 
 ### Q: How many sides does a heptagon have?
@@ -3723,6 +3946,13 @@
 - Five
 - Thrice
 - Once
+
+
+### Q: How many timezones does Russia have?
+- **Correct Answer:** 11
+- 6
+- 24
+- 16
 
 
 ### Q: How many total monsters appear in Monster Hunter Generations?
@@ -3950,7 +4180,7 @@
 
 
 ### Q: How would one say goodbye in Spanish?
-- **Correct Answer:** Adiós
+- **Correct Answer:** Adió;s
 -  Hola
 - Au Revoir
 - Salir
@@ -4082,6 +4312,13 @@
 ### Q: Igneous rocks are formed by excessive heat and pressure.
 - **Correct Answer:** False
 - True
+
+
+### Q: Ikki Kurogane is known by what nickname at the beginning of "Chivalry of a Failed Knight"?
+- **Correct Answer:** Worst One
+- Another One
+- Blazer
+- Princess
 
 
 ### Q: IMAX stands for Image Maximum.
@@ -4331,6 +4568,13 @@
 - Chop
 
 
+### Q: In "Final Fantasy VI", what is the name of (summoned) Gilgamesh's weakest attack?
+- **Correct Answer:** Excalipoor
+- Excalibore
+- Excalisnore
+- Excalisore
+
+
 ### Q: In "FTL: Faster Than Light", how many races are there, including the Lanius?
 - **Correct Answer:** 8
 - 9
@@ -4502,6 +4746,13 @@
 - Agrabah
 - Land of Departure
 - Disney Town
+
+
+### Q: In "Kingdom Hearts", what mission are Donald and Goofy assigned by King Mickey?
+- **Correct Answer:** To find the Key bearer and stick with him!
+- To find the Key bearer and steal the key!
+- To find the Key bearer and report back!
+- To find the Key bearer and kill him!
 
 
 ### Q: In "Kingdom Hearts", who abducts Jasmine in the Lamp Chamber?
@@ -4686,6 +4937,13 @@
 ### Q: In "Overwatch," an allied McCree will say "Step right up" upon using his ultimate ability Deadeye.
 - **Correct Answer:** True
 - False
+
+
+### Q: In "Overwatch," what is the hero McCree's full name?
+- **Correct Answer:** Jesse McCree
+- Jack "McCree" Morrison
+- Gabriel Reyes
+- Jamison "Deadeye" Fawkes
 
 
 ### Q: In "Paper Mario: The Thousand Year Door", what is Hooktail's weakness?
@@ -4910,6 +5168,13 @@
 - Grapork sauce
 
 
+### Q: In "Star Trek", who was the founder of the Klingon Empire and its philosophy?
+- **Correct Answer:** Kahless the Unforgettable
+- Lady Lukara of the Great Hall
+- Molor the Unforgiving
+- Dahar Master Kor
+
+
 ### Q: In "Star Trek: The Next Generation", Data is the only android in existence.
 - **Correct Answer:** False
 - True
@@ -4932,6 +5197,13 @@
 ### Q: In "Starbound", the track played by the Decorated Music Box is named "Atlas".
 - **Correct Answer:** True
 - False
+
+
+### Q: In "Starbound", what is the max HP of the monster "Punchy"?
+- **Correct Answer:** 50,000 HP
+- 9,000,000 HP
+- 100 HP
+- 150,000 HP
 
 
 ### Q: In "Super Mario 3D World", the Double Cherry power-up originated from a developer accidentally making two characters controllable.
@@ -4973,6 +5245,11 @@
 - 215
 - 195
 - 225
+
+
+### Q: In "Team Fortress 2", the "Bill's Hat" is a reference to the game "Dota 2".
+- **Correct Answer:** False
+- True
 
 
 ### Q: In "Team Fortress 2", what is the fastest taunt kill that can be pulled off?
@@ -5057,6 +5334,11 @@
 - At High School
 - At Church
 - At 742 Evergreen Terrace
+
+
+### Q: In "The Sims" series, the most members in a household you can have is 8.
+- **Correct Answer:** True
+- False
 
 
 ### Q: In "The Witness", how many lasers must be activated to get into the mountain area?
@@ -5198,6 +5480,11 @@
 - Hicksville, New York
 - Jacksonville, Florida
 - Conway, Arkansas
+
+
+### Q: In 1967, a magazine published a story about extracting hallucinogenic chemicals from bananas to raise moral questions about banning drugs.
+- **Correct Answer:** True
+- False
 
 
 ### Q: In 1978, Superman teamed up with what celebrity, to defeat an alien invasion?
@@ -5566,6 +5853,13 @@
 - Change
 
 
+### Q: In bowling, what is the term used for getting three consecutive strikes?
+- **Correct Answer:** Turkey
+- Flamingo
+- Birdie
+- Eagle
+
+
 ### Q: In Breaking Bad, the initials W.W. refer to which of the following?
 - **Correct Answer:** Walter White
 - William Wolf
@@ -5620,6 +5914,11 @@
 - 2
 - 3
 - 4
+
+
+### Q: In career mode of "Need for Speed: Underground 2", the first car the player can drive is the BMW M3 GTR.
+- **Correct Answer:** False
+- True
 
 
 ### Q: In Chemistry, how many isomers does Butanol (C4H9OH) have?
@@ -5695,6 +5994,13 @@
 - 7890728
 - 7256380
 - 7726354
+
+
+### Q: In Counter-Strike: Global Offensive, what's the rarity of discontinued skins called?
+- **Correct Answer:** Contraband
+- Discontinued
+- Diminished
+- Limited
 
 
 ### Q: In CSS, which of these values CANNOT be used with the "position" property?
@@ -5814,6 +6120,13 @@
 - X-01
 
 
+### Q: In Fallout: New Vegas, upon starting each one of the four campaign DLCs, which one of them does not have a warning screen/recommended level? 
+- **Correct Answer:** Honest Hearts 
+- Old World Blues
+- Lonesome Road
+- Dead Money
+
+
 ### Q: In Fallout: New Vegas, which one of these casinos can you not play in?
 - **Correct Answer:** Lucky 38
 - The Tops
@@ -5854,6 +6167,13 @@
 - Ayrton Senna
 - Ronald Ratzenberger
 - Gilles Villeneuve
+
+
+### Q: In Forza Motorsport 6, which of these track-exclusive cars was NOT featured in the game, either originally with the game or added as DLC?
+- **Correct Answer:** Aston Martin Vulcan
+- Ferrari FXX-K
+- McLaren P1 GTR
+- Lotus E23
 
 
 ### Q: In France, a hunting license or a sport-shooting license is needed to purchase any firearm.
@@ -5906,6 +6226,13 @@
 - De Santos
 - Watson
 - Simpson
+
+
+### Q: In Grand Theft Auto: V, what wanted level does the player receive if they enter Zancudo Army Base north of Los Santos?
+- **Correct Answer:** 4
+- 3
+- 5
+- 1
 
 
 ### Q: In Greek mythology, Hera is the goddess of harvest.
@@ -5977,6 +6304,13 @@
 - True
 
 
+### Q: In Hitman: Blood Money, what is the name of the target in the mission "Death of a Showman"?
+- **Correct Answer:** Joseph Clarence
+- The Swing King
+- Maynard John
+- Manuel Delgado
+
+
 ### Q: In Hollow Knight, how many Precepts does Zote have?
 - **Correct Answer:** Fifty-Seven
 - Sixty-Nine
@@ -6010,6 +6344,13 @@
 - Jotaro Kujo
 - Jolyne Cujoh
 - Kujo Jotaro
+
+
+### Q: In JoJo's Bizarre Adventure, who says "Yare yare daze"?
+- **Correct Answer:** Jotaro Kujo
+- Joseph Joestar
+- Jolyne Cujoh
+- Koichi Hirose
 
 
 ### Q: In June 2017, Saudi Arabia and Egypt broke off ties with which country over its supposed support for terrorism?
@@ -6127,6 +6468,13 @@
 - Dirtcowl Wurm
 
 
+### Q: In Margaret Atwood's "The Handmaid's Tale", what is Offred's real name is implied to be?
+- **Correct Answer:** June
+- August
+- April
+- May
+
+
 ### Q: In Marvel Comics, Taurus is the founder and leader of which criminal organization?
 - **Correct Answer:** Zodiac
 - Scorpio
@@ -6174,6 +6522,20 @@
 - Ink sac
 - Pumpkin
 - Fishing rod
+
+
+### Q: In Minecraft, which two items must be combined to craft a torch?
+- **Correct Answer:** Stick and Coal
+- Stick and Fire
+- Wood and Coal
+- Wood and Fire
+
+
+### Q: In Minecraft: Java Edition, which of the following feature/block was added to Survival mode in Beta 1.3?
+- **Correct Answer:** Beds
+- Hunger
+- The Nether
+- Grass
 
 
 ### Q: In Miss Kobayashi's Dragon Maid, Tohru is a member of the harmony faction.
@@ -6359,7 +6721,7 @@
 
 ### Q: In Overwatch, what is Lúcio's full name?
 - **Correct Answer:** Lúcio Correia Dos Santos
-- Lúcio Luiz Lós Guilherme
+- Lúcio Luiz Ló;s Guilherme
 - Lúcio João Lucas
 - Lúcio Chupar Prima
 
@@ -6404,6 +6766,13 @@
 - Sableye
 - Spiritomb
 - Silvally 
+
+
+### Q: In poker, "EV" means what?
+- **Correct Answer:** Expected Value
+- Equity Value
+- Equivalent Variation
+- Equity Variation
 
 
 ### Q: In Pokémon Chronicles, why was Misty afraid of Gyarados?
@@ -6550,6 +6919,11 @@
 - Irish-Royal Alliance
 
 
+### Q: In Resident Evil 4, the Chicago Typewriter has infinite ammo.
+- **Correct Answer:** True
+- False
+
+
 ### Q: In Riot Games "League of Legends" the name of Halloween event is called "The Reckoning".
 - **Correct Answer:** False
 - True
@@ -6565,6 +6939,13 @@
 - 60
 - 15
 - 90
+
+
+### Q: In Romance of the Three Kingdoms, who was not a member of the Peach Garden Oath?
+- **Correct Answer:** Zhao Yun
+- Liu Bei
+- Guan Yu
+- Zhang Fei
 
 
 ### Q: In Rudyard Kipling's "The Jungle Book", what type of snake was Kaa?
@@ -6608,6 +6989,13 @@
 - 6
 - 3
 - 0
+
+
+### Q: In Shakespeare's play Julius Caesar, Caesar's last words were...
+- **Correct Answer:** Et tu, Brute? 
+- Iacta alea est!
+- Vidi, vini, vici.
+- Aegri somnia vana.
 
 
 ### Q: In Sid Meier's Civilization V, which World Wonder can only be built in cities on or next to a desert?
@@ -7078,6 +7466,11 @@
 - 4
 
 
+### Q: In the "To Love-Ru" series, Peke is considered a female robot.
+- **Correct Answer:** True
+- False
+
+
 ### Q: In the "Toaru Kagaku no Railgun" anime,  espers can only reach a maximum of level 6 in their abilities.
 - **Correct Answer:** False
 - True
@@ -7340,9 +7733,23 @@
 - Shang Tsung
 
 
+### Q: In the Animal Crossing series, which flower is erroneously called the "Jacob's Ladder"?
+- **Correct Answer:** Lily of the Valley
+- Hydrangea
+- Harebell
+- Yarrow
+
+
 ### Q: In the animated series Futurama, the character Phllip J. Fry is his own grandfather.
 - **Correct Answer:** True
 - False
+
+
+### Q: In the animated series RWBY, what is the name of the weapon used by Weiss Schnee?
+- **Correct Answer:** Myrtenaster
+- Gambol Shroud
+- Crescent Rose
+- Ember Celica
 
 
 ### Q: In the anime "Gintama" which accessory/article of clothing is the character Shinpachi commonly referred to as?
@@ -7481,6 +7888,13 @@
 - Red
 - Green
 - Blue
+
+
+### Q: In the beta version of the 1986 game "The Legend of Zelda", players have the choice between a sword and what other item?
+- **Correct Answer:** Boomerang 
+- Spear
+- Slingshot
+- Crossbow
 
 
 ### Q: In the Black Mirror episode "Bandersnatch", PAC-MAN stands for:
@@ -7674,6 +8088,13 @@
 - Too Violent
 
 
+### Q: In the film "Interstellar", how long did they spend on Miller's planet?
+- **Correct Answer:** 23 years, 4 months, and 8 days
+- 15 years, 2 months, and 15 days
+- 10 months and 6 days
+- 26 years, 4 months, and 10 days
+
+
 ### Q: In the film "John Wick" why does John Wick get out of retirement?
 - **Correct Answer:** His puppy is killed and his car was stolen
 - He was punched in the face
@@ -7796,6 +8217,13 @@
 - "Don't move."
 
 
+### Q: In the game "Persona 4", what is the canonical name of the protagonist?
+- **Correct Answer:** Yu Narukami
+- Chino Mashido
+- Tunki Sunada
+- Masaki Narinaka
+
+
 ### Q: In the game "Racko" you may pick up ANY card from the discard pile.
 - **Correct Answer:** False
 - True
@@ -7872,6 +8300,13 @@
 - Law Firm
 
 
+### Q: In the game Battleblock Theater, what was the name of the voice actor who voiced the narrator?
+- **Correct Answer:** Will Stamper
+- Steve Blum
+- Richard Epcar
+- Yuri Lowenthal
+
+
 ### Q: In the game Call of Duty, what is the last level where you play as an American soldier?
 - **Correct Answer:** Festung Recogne
 - Ste. Mere-Eglise (Day)
@@ -7893,6 +8328,13 @@
 - Ultimate Dancer
 
 
+### Q: In the game Dark Souls, what is the name of the region you're in for the majority of the game?
+- **Correct Answer:** Lordran
+- Drangleic
+- Oolacile
+- Catarina
+
+
 ### Q: In the game Dead by Daylight, the killer Michael Myers is refered to as "The Shape".
 - **Correct Answer:** True
 - False
@@ -7910,6 +8352,13 @@
 - The Bullet
 - The Robot
 - The Cultist
+
+
+### Q: In the game Half-Life, which enemy is showcased as the final boss?
+- **Correct Answer:** The Nihilanth
+- Dr. Wallace Breen
+- G-Man
+- The Gonarch
 
 
 ### Q: In the game Minecraft, how many iron ingots are required to make an iron golem?
@@ -8027,6 +8476,11 @@
 ### Q: In the Greek Mythology, the god of war is called Mars.
 - **Correct Answer:** False
 - True
+
+
+### Q: In the Greek Mythology, the Gorgon can turn those who behold her to stone.
+- **Correct Answer:** True
+- False
 
 
 ### Q: In the Half-Life 2 universe, how long did it take for the Combine to take complete control of the earth?
@@ -8218,6 +8672,20 @@
 - Shiv
 
 
+### Q: In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?
+- **Correct Answer:** Ulgrotha
+- Bant
+- Llanowar
+- Tazeem
+
+
+### Q: In the Mario Kart and Smash Bros. Games, Princess Rosalina is considered what weight class?
+- **Correct Answer:** Heavy
+- Medium
+- Light
+- Light-Medium
+
+
 ### Q: In the Mario Kart series, which game introduced the "Shield Drifting" mechanic?
 - **Correct Answer:** Mario Kart Arcade GP DX
 - Mario Kart: Double Dash
@@ -8315,6 +8783,13 @@
 - Carson
 - Jackson
 - Willy
+
+
+### Q: In the movie "Scream" who is Ghost Face?
+- **Correct Answer:** Billy Loomis and Stu Macher
+- Dewey Riley
+- Sidney Prescott
+- Archie Prescott and Philip Marv
 
 
 ### Q: In the movie "Spaceballs", what are the Spaceballs attempting to steal from Planet Druidia?
@@ -8804,6 +9279,13 @@
 - Alice
 
 
+### Q: In the Team Fortress 2 canon, what did Shakespearicles NOT invent?
+- **Correct Answer:** Stairs
+- Two-Story Building
+- Rocket Launcher
+- Stage Play
+
+
 ### Q: In the television show "Lazy Town", who is the actor of Robbie Rotten?
 - **Correct Answer:** Stefán Stefánsson
 - Adam Sandler
@@ -8884,6 +9366,13 @@
 - Hong Siyoung
 
 
+### Q: In the video game "League of Legends" which character is known as "The Sinister Blade"?
+- **Correct Answer:** Katarina
+- Shaco
+- Akali
+- Zed
+
+
 ### Q: In the video game "Metal Gear Solid", what did Revolver Ocelot consider the greatest handgun ever made?
 - **Correct Answer:** Colt Single Action Army
 - Colt Python
@@ -8941,6 +9430,13 @@
 - Hanzo
 - Pharah
 - Soldier: 76
+
+
+### Q: In the video game series "Disgaea", what word does the character Prinny have to include in all sentences they speak?
+- **Correct Answer:** "Dood"
+- "Master"
+- "Plip"
+- "Boom"
 
 
 ### Q: In the video game Team Fortress 2, which of these is NOT a primary?
@@ -9486,6 +9982,13 @@
 - 1840
 
 
+### Q: In what year was the card game Magic: the Gathering first introduced?
+- **Correct Answer:** 1993
+- 1987
+- 1998
+- 2003
+
+
 ### Q: In what year was the famous 45 foot tall Hollywood sign first erected?
 - **Correct Answer:** 1923
 - 1903
@@ -9528,6 +10031,13 @@
 - 2001
 
 
+### Q: In what year was the game "Fallout" released?
+- **Correct Answer:** 1997
+- 1998
+- 1999
+- 1996
+
+
 ### Q: In what year was the game "FTL: Faster Than Light" released?
 - **Correct Answer:** 2012
 - 2014
@@ -9540,6 +10050,13 @@
 - 1982
 - 1980
 - 1990
+
+
+### Q: In what year was the M1911 pistol designed?
+- **Correct Answer:** 1911
+- 1907
+- 1899
+- 1917
 
 
 ### Q: In what year was the movie "Police Academy" released?
@@ -9605,6 +10122,20 @@
 - High Society
 
 
+### Q: In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?
+- **Correct Answer:** Westworld
+- Runaway
+- Android
+- The Terminators
+
+
+### Q: In which African country was the 2006 film 'Blood Diamond' mostly set in?
+- **Correct Answer:** Sierra Leone
+- Liberia
+- Burkina Faso
+- Central African Republic
+
+
 ### Q: In which British seaside town was the BBC sitcom "Fawlty Towers" set?
 - **Correct Answer:** Torquay
 - Blackpool
@@ -9627,6 +10158,13 @@
 
 
 ### Q: In which city is the Big Nickel located in Canada?
+- **Correct Answer:** Sudbury, Ontario
+- Calgary, Alberta
+- Halifax, Nova Scotia 
+- Victoria, British Columbia
+
+
+### Q: In which city, is the Big Nickel located in Canada?
 - **Correct Answer:** Sudbury, Ontario
 - Calgary, Alberta
 - Halifax, Nova Scotia 
@@ -10201,6 +10739,11 @@
 - True
 
 
+### Q: Jeb Bush was elected as Governor of Florida in 2002, starting his political career.
+- **Correct Answer:** False
+- True
+
+
 ### Q: Jingle Bells was originally meant for Thanksgiving
 - **Correct Answer:** True
 - False
@@ -10448,6 +10991,13 @@
 - False
 
 
+### Q: Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?
+- **Correct Answer:** The Revenant
+- The Wolf Of Wall Street
+- Shutter Island
+- Inception
+
+
 ### Q: Leonardo DiCaprio won an Oscar for Best Actor in 2004's "The Aviator".
 - **Correct Answer:** False
 - True
@@ -10530,6 +11080,11 @@
 - Freddie Mercury
 - Paul McCartney
 - Johnny Cash
+
+
+### Q: Luigi is taller than Mario?
+- **Correct Answer:** True
+- False
 
 
 ### Q: M.U.G.E.N. is the name for what type of Game Engine?
@@ -10645,6 +11200,11 @@
 - True
 
 
+### Q: Michael Jackson had a pet python named 'Crusher'.
+- **Correct Answer:** True
+- False
+
+
 ### Q: Michael Jackson wrote The Simpsons song "Do the Bartman".
 - **Correct Answer:** False
 - True
@@ -10675,6 +11235,13 @@
 ### Q: Mitsubishi Motors has had a 30-year partnership with Jackie Chan, whose movies have prominently featured their vehicles.
 - **Correct Answer:** True
 - False
+
+
+### Q: Mobile hardware and software company "Blackberry Limited" was founded in which country?
+- **Correct Answer:** Canada
+- Norway
+- United States of America
+- United Kingdom
 
 
 ### Q: Moby, an American DJ, singer, and musician, achieved worldwide success for the 1999 release of which of the following albums?
@@ -10765,6 +11332,11 @@
 - False
 
 
+### Q: NCIS stands for "Navy Corps Investigative Service"
+- **Correct Answer:** False
+- True
+
+
 ### Q: Neil Hamburger is played by which comedian?
 - **Correct Answer:** Gregg Turkington
 - Nathan Fielder
@@ -10777,6 +11349,13 @@
 - Sleeping with your eyes open
 - Breaking glass with your voice
 - Swimming in freezing water
+
+
+### Q: Neptune's greek name was...
+- **Correct Answer:** Poseidon
+- Ares
+- Zeus
+- Apollo
 
 
 ### Q: New Haven is the capital city of the state of Connecticut in the United States.
@@ -10933,6 +11512,13 @@
 - $220
 
 
+### Q: On a standard Monopoly board, which square is diagonally opposite 'Go'? 
+- **Correct Answer:** Free Parking
+- Go to Jail
+- Jail
+- The Electric Company
+
+
 ### Q: On average, Americans consume 100 pounds of what per second?
 - **Correct Answer:** Chocolate
 - Potatoes
@@ -11085,6 +11671,13 @@
 - September 2, 1962
 
 
+### Q: On which day did the attempted coup d'etat of 1991 in the Soviet Union begin?
+- **Correct Answer:** August 19
+- August 21
+- December 26
+- December 24
+
+
 ### Q: On which day did the World Wide Web go online?
 - **Correct Answer:** December 20, 1990
 - December 17, 1996
@@ -11106,6 +11699,11 @@
 - Shang Mu
 
 
+### Q: One of Barack Obama's United States presidential campaign slogan's was "Yes We Can".
+- **Correct Answer:** True
+- False
+
+
 ### Q: One of Donald Trump's 2016 Presidential Campaign promises was to build a border wall between the United States and Mexico.
 - **Correct Answer:** True
 - False
@@ -11116,6 +11714,13 @@
 - 6 to 10 percent
 - 1 to 3 percent
 - less than 1 percent
+
+
+### Q: One of the early prototypes of the Sega Dreamcast controller resembled which of the following?
+- **Correct Answer:** Television Remote
+- Tablet
+- Hairdryer
+- Flip Phone
 
 
 ### Q: One of the Nintendo Entertainment System voice channels supports playback of sound samples. Which one?
@@ -11162,6 +11767,11 @@
 
 
 ### Q: Otters have pockets under their arms for carrying their favourite snacks and rocks.
+- **Correct Answer:** True
+- False
+
+
+### Q: Ottoman Empire was created in 1299.
 - **Correct Answer:** True
 - False
 
@@ -11448,6 +12058,11 @@
 - True
 
 
+### Q: Rabbits are carnivores.
+- **Correct Answer:** False
+- True
+
+
 ### Q: Rabbits are rodents.
 - **Correct Answer:** False
 - True
@@ -11728,6 +12343,11 @@
 - True
 
 
+### Q: Sir Issac Newton served as a Member of Parliament, but the only recorded time he spoke was to complain about a draft in the chambers.
+- **Correct Answer:** True
+- False
+
+
 ### Q: Sitting for more than three hours a day can cut two years off a person's life expectancy.
 - **Correct Answer:** True
 - False
@@ -11800,7 +12420,7 @@
 ### Q: Spain was formed in 1469 with the marriage of Isabella I of Castile and Ferdinand II of what other Iberian kingdom?
 - **Correct Answer:** Aragon
 - Galicia
-- León
+- Leó;n
 - Navarre
 
 
@@ -11812,6 +12432,16 @@
 ### Q: St. Louis is the capital of the US State Missouri.
 - **Correct Answer:** False
 - True
+
+
+### Q: Stagecoach owned "South West Trains" before losing the rights to FirstGroup and MTR in March of 2017.
+- **Correct Answer:** True
+- False
+
+
+### Q: Stanley Kubrick's "Dr. Strangelove" (1964) originally ended with a large pie fight in the war room.
+- **Correct Answer:** True
+- False
 
 
 ### Q: Stars consist mainly of hydrogen and which other gas?
@@ -11851,6 +12481,16 @@
 
 
 ### Q: Studies suggest that approximately 40% of the world population is left-handed.
+- **Correct Answer:** False
+- True
+
+
+### Q: Studio Ghibli is a Japanese animation studio responsible for the films "Wolf Children" and "The Boy and the Beast".
+- **Correct Answer:** False
+- True
+
+
+### Q: Sugar contains fat.
 - **Correct Answer:** False
 - True
 
@@ -11969,13 +12609,6 @@
 - 4th
 
 
-### Q: The "fairy" type made it's debut in which generation of the Pokemon core series games?
-- **Correct Answer:** 6th
-- 2nd
-- 7th
-- 4th
-
-
 ### Q: The "Gympie Stinger" is the deadliest plant in the world.
 - **Correct Answer:** False
 - True
@@ -12005,6 +12638,13 @@
 - Arm
 - Hand
 - Head
+
+
+### Q: The "To Love-Ru" Manga was started in what year?
+- **Correct Answer:** 2006
+- 2007
+- 2004
+- 2005
 
 
 ### Q: The "Trail of Tears" was a result of which United States President's Indian Removal Policy?
@@ -12040,6 +12680,11 @@
 - Kidney
 - Liver
 - Brain
+
+
+### Q: The 'Raspberry Pi' series of single-board computers were created in the United States.
+- **Correct Answer:** False
+- True
 
 
 ### Q: The 'Squaring the Circle' problem is solvable.
@@ -12249,6 +12894,11 @@
 - True
 
 
+### Q: The anime Attack on Titan was directed by Tetsurō Araki, the same person who directed the anime Highschool of the Dead.
+- **Correct Answer:** True
+- False
+
+
 ### Q: The Arab Spring was a series of protests and rebellions that began in which of these Arab nations?
 - **Correct Answer:** Tunisia
 - Morocco
@@ -12290,6 +12940,11 @@
 ### Q: The average lifespan of a wildcat is only around 5-6 years. 
 - **Correct Answer:** False
 - True
+
+
+### Q: The average woman is 5 inches / 13 centimeters shorter than the average man.
+- **Correct Answer:** True
+- False
 
 
 ### Q: The Axiom of Preventive Medicine states that people with ___ risk for a disease should be screened and we should treat ___ of those people.
@@ -12348,6 +13003,13 @@
 ### Q: The Beatles' band name was inspired by the band The Crickets.
 - **Correct Answer:** True
 - False
+
+
+### Q: The biggest distinction between a eukaryotic cell and a prokaryotic cell is:
+- **Correct Answer:** The presence or absence of a nucleus
+- The overall size
+- The presence or absence of certain organelles
+- The mode of reproduction
 
 
 ### Q: The bikini is named after the "Bikini Atoll", an island where the United States conducted tests on atomic bombs.
@@ -12431,6 +13093,11 @@
 - The Phantom
 - The Shadow Demon
 - Larry
+
+
+### Q: The British organisation CAMRA stands for The Campaign for Real Ale.
+- **Correct Answer:** True
+- False
 
 
 ### Q: The British Rail Class 700, Class 707 and the Class 717 are part of what train family?
@@ -12608,6 +13275,11 @@
 - True
 
 
+### Q: The communication protocol NFC stands for Near-Field Control.
+- **Correct Answer:** False
+- True
+
+
 ### Q: The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?
 - **Correct Answer:** Taiwan
 - United States
@@ -12627,6 +13299,11 @@
 - Laos
 - Perú
 - Kenya
+
+
+### Q: The country song  "A Boy Named Sue" was written by Shel Silverstein.
+- **Correct Answer:** True
+- False
 
 
 ### Q: The cover of The Beatles album "Abbey Road" featured a Volkswagen Beetle in the background.
@@ -12838,6 +13515,11 @@
 - January 20, 2010
 
 
+### Q: The film "2001: A Space Odyssey" was released on December 31st, 2000.
+- **Correct Answer:** False
+- True
+
+
 ### Q: The film Mad Max: Fury Road features the Dies Irae  from which composer's requiem?
 - **Correct Answer:** Verdi
 - Mozart
@@ -12928,6 +13610,11 @@
 - False
 
 
+### Q: The flag of South Africa features 7 colours.
+- **Correct Answer:** False
+- True
+
+
 ### Q: The Flag of the European Union has how many stars on it?
 - **Correct Answer:** 12
 - 10
@@ -12939,7 +13626,7 @@
 - **Correct Answer:** Murcia
 - Asturias
 - Navarre
-- León
+- Leó;n
 
 
 ### Q: The football video game series "Pro Evolution Soccer" is developed by which company?
@@ -13039,6 +13726,11 @@
 - True
 
 
+### Q: The game "Pocket Morty" has a Morty called "Pocket Mortys Morty"?
+- **Correct Answer:** True
+- False
+
+
 ### Q: The game Garry's Mod originally took assets and codes from the popular Half Life 2 mod JBmod.
 - **Correct Answer:** True
 - False
@@ -13069,6 +13761,13 @@
 ### Q: The Great Wall of China is visible from the moon.
 - **Correct Answer:** False
 - True
+
+
+### Q: The greek god Poseidon was the god of what?
+- **Correct Answer:** The Sea
+- War
+- Sun
+- Fire
 
 
 ### Q: The gunpowder plot was a well-known failed assassination attempt against which of England's then&nbsp;reigning monarchs?
@@ -13121,6 +13820,13 @@
 - Britain
 - Belgium
 - France
+
+
+### Q: The heroine of "Humanity Has Declined" is a mediator between humans and what?
+- **Correct Answer:** Fairies
+- Elves
+- The Earth
+- Animals
 
 
 ### Q: The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?
@@ -13262,6 +13968,13 @@
 - True
 
 
+### Q: The key of sharps does the key of G# minor contain?
+- **Correct Answer:** 5
+- 3
+- 7
+- 0
+
+
 ### Q: The Khajiit are a race of cat-like creatures from which epic series of role-playing games, set across the land of Tamriel?
 - **Correct Answer:** The Elder Scrolls
 - Lord of the Rings
@@ -13289,6 +14002,11 @@
 ### Q: The Klingon home planet is Qo'noS.
 - **Correct Answer:** True
 - False
+
+
+### Q: The Konami Code is known as Up, Up, Down, Down, Left, Right, Right, Left, B, A, Start.
+- **Correct Answer:** False
+- True
 
 
 ### Q: The Korean War ended in 1953 without any ceasefire.
@@ -13391,6 +14109,13 @@
 - Las Vegas
 - Boston
 - Seattle
+
+
+### Q: The LS1 engine is how many cubic inches?
+- **Correct Answer:** 346
+- 350
+- 355
+- 360
 
 
 ### Q: The LS2 engine is how many cubic inches?
@@ -13746,6 +14471,13 @@
 - Oregon, United States
 
 
+### Q: The numbering system with a radix of 16 is more commonly referred to as 
+- **Correct Answer:** Hexidecimal
+- Binary
+- Duodecimal
+- Octal
+
+
 ### Q: The NVidia GTX 1080 gets its name because it can only render at a 1920x1080 screen resolution.
 - **Correct Answer:** False
 - True
@@ -14043,6 +14775,13 @@
 - False
 
 
+### Q: The Second Boer War in 1899 was fought where?
+- **Correct Answer:** South Africa
+- Argentina
+- Nepal
+- Bulgaria
+
+
 ### Q: The seed drill was invented by which British inventor?
 - **Correct Answer:** Jethro Tull
 - Charles Babbage
@@ -14083,6 +14822,11 @@
 
 
 ### Q: The Sniper's SMG in Team Fortress 2, was originally intended to be the Scout's primary weapon.
+- **Correct Answer:** True
+- False
+
+
+### Q: The snowmobile was invented by Canadian Joseph-Armand Bombardier in 1937.
 - **Correct Answer:** True
 - False
 
@@ -14269,11 +15013,23 @@
 - Pineapple
 
 
+### Q: The T-Mobile Sidekick smartphone is a re-branded version of the Danger Hiptop.
+- **Correct Answer:** True
+- False
+
+
 ### Q: The tale of Robin Hood originates from which country?
 - **Correct Answer:** England
 - France
 - Portugal
 - Scotland
+
+
+### Q: The teapot often seen in many 3D modeling applications is called what?
+- **Correct Answer:** Utah Teapot
+- Pixar Teapot
+- 3D Teapot
+- Tennessee Teapot
 
 
 ### Q: The television show Doctor Who first aired in 1963.
@@ -14341,6 +15097,11 @@
 - My Hatred
 - My Sadness
 - My Desire
+
+
+### Q: The title of the 1969 film "Krakatoa, East_of Java" is incorrect, as Krakatoa is in fact west of Java.
+- **Correct Answer:** True
+- False
 
 
 ### Q: The top human players can easily beat the top computers at chess
@@ -14420,6 +15181,11 @@
 ### Q: The United States of America declared their independence from the British Empire on July 4th, 1776.
 - **Correct Answer:** True
 - False
+
+
+### Q: The United States of America was the first country to launch a man into space.
+- **Correct Answer:** False
+- True
 
 
 ### Q: The United States was a member of the League of Nations.
@@ -14597,6 +15363,13 @@
 - To count
 
 
+### Q: The words "bungalow" and "shampoo" originate from the languages of which country?
+- **Correct Answer:** India
+- Papua New Guinea
+- Ethiopia
+- China
+
+
 ### Q: The World Chess Championship in Chess, Act 1 is set in which Italian city?
 - **Correct Answer:** Merano
 - Venice
@@ -14657,6 +15430,11 @@
 
 
 ### Q: There are no roads in/out of Juneau, Alaska.
+- **Correct Answer:** True
+- False
+
+
+### Q: There aren't any live-action clones in "Star Wars: Episode III - Revenge of the Sith".
 - **Correct Answer:** True
 - False
 
@@ -14795,6 +15573,13 @@
 - Symbian
 
 
+### Q: This movie contains the quote, "Houston, we have a problem."
+- **Correct Answer:** Apollo 13
+- The Right Stuff
+- Capricorn One
+- Marooned
+
+
 ### Q: This movie contains the quote, "I feel the need ... the need for speed!"
 - **Correct Answer:** Top Gun
 - Days of Thunder
@@ -14828,6 +15613,13 @@
 - Hamlet
 - The Tempest
 - King Lear
+
+
+### Q: This trope refers to minor characters that are killed off to show how a monster works.
+- **Correct Answer:** Red Shirt
+- Minions
+- Expendables
+- Cannon Fodder
 
 
 ### Q: This weapon in Counter-Strike: Global Offensive does not exist in real life.
@@ -15076,6 +15868,11 @@
 - True
 
 
+### Q: Vikings were the first Europeans to discover North America.
+- **Correct Answer:** True
+- False
+
+
 ### Q: Vincent van Gogh cut off one of his ears.
 - **Correct Answer:** True
 - False
@@ -15139,6 +15936,13 @@
 - Sweetie Pie
 - Wendy Pie
 - Honey Pie
+
+
+### Q: What 1970's American ballad referred to the 1959 plane crash as the "the day the music died"?
+- **Correct Answer:** American Pie
+- Kentucky Rain
+- I Will Always Love You
+- Rock 'n' Roll Suicide
 
 
 ### Q: What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?
@@ -15321,6 +16125,13 @@
 - Bone
 - Ivory
 - Skin
+
+
+### Q: What are Sans and Papyrus named after in "Undertale"?
+- **Correct Answer:** Fonts
+- Plants
+- Companies
+- Ancient writing paper
 
 
 ### Q: What are the base station trackers used for the HTC Vive called?
@@ -15610,6 +16421,13 @@
 - White
 
 
+### Q: What color is Ryūko Matoi's half of the Scissor Blade in the anime Kill la KIll?
+- **Correct Answer:** Red
+- Green
+- Blue
+- Purple
+
+
 ### Q: What color is the iconic arcade character Q*Bert?
 - **Correct Answer:** Orange
 - Blue
@@ -15713,6 +16531,13 @@
 - China
 - South Korea
 - Vietnam
+
+
+### Q: What country has a horizontal bicolor red and white flag?
+- **Correct Answer:** Monaco
+- Bahrain
+- Malta
+- Liechenstein
 
 
 ### Q: What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?
@@ -16002,6 +16827,13 @@
 - Active Department
 
 
+### Q: What does Bart sell his soul for in The Simpsons episode 'Bart Sells His Soul'?
+- **Correct Answer:** $5
+- A Copy of Bonestorm 2
+- $100
+- A Giant Gobstopper
+
+
 ### Q: What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?
 - **Correct Answer:** Cardiopulmonary resuscitation
 - Chronic pain relief
@@ -16189,6 +17021,13 @@
 - Deformed Fish
 - Strange Crab
 - Anomalous Clam
+
+
+### Q: What does the term "isolation" refer to in microbiology?
+- **Correct Answer:** The separation of a strain from a natural, mixed population of living microbes
+- A lack of nutrition in microenviroments
+- The nitrogen level in soil
+- Testing effects of certain microorganisms in an isolated enviroments, such as caves
 
 
 ### Q: What does the term GPU stand for?
@@ -16513,6 +17352,13 @@
 - Fencing
 
 
+### Q: What is a "dakimakura"?
+- **Correct Answer:** A body pillow
+- A Chinese meal, essentially composed of fish
+- A yoga posture
+- A word used to describe two people who truly love each other
+
+
 ### Q: What is a Burgee?
 - **Correct Answer:** A flag
 - A rope
@@ -16651,6 +17497,13 @@
 - William Roosevelt Clinton
 - William Truman Clinton
 - William Lincoln Clinton
+
+
+### Q: What is Gabe Newell's favorite class in Team Fortress 2?
+- **Correct Answer:** Spy
+- Heavy
+- Medic
+- Pyro
 
 
 ### Q: What is Gatomon's name in the original Japanese version of Digimon Adventure?
@@ -16849,6 +17702,20 @@
 - Scoobity Doo
 
 
+### Q: What is Scooby-Doo's real name?
+- **Correct Answer:** Scoobert
+- Scooter
+- Scrappy
+- Shooby
+
+
+### Q: What is Solid Snake's real name?
+- **Correct Answer:** David
+- Solid Snake
+- John
+- Huey
+
+
 ### Q: What is special about Lake Titicaca?
 - **Correct Answer:** Highest navigable lake
 - Longest lake in the world
@@ -16912,6 +17779,13 @@
 - 200 MPH
 
 
+### Q: What is the AK-47's name in Counter Strike: Source?
+- **Correct Answer:** CV-47
+- AK-74
+- AK
+- CZ-75
+
+
 ### Q: What is the Alien Race in the game "Lego Racers 2" known as?
 - **Correct Answer:** Ramas
 - Slizers
@@ -16931,6 +17805,13 @@
 - Bruce Wayne
 - Arthur Curry
 - John Jones
+
+
+### Q: What is the approximate value of mathematical constant e?
+- **Correct Answer:** 2.72
+- 3.14
+- 1.62
+- 1.41
 
 
 ### Q: What is the area of a circle with a diameter of 20 inches if π= 3.1415?
@@ -17118,7 +17999,7 @@
 ### Q: What is the capital of Chile?
 - **Correct Answer:** Santiago
 - Valparaíso
-- Copiapó
+- Copiapó;
 - Antofagasta
 
 
@@ -17227,6 +18108,13 @@
 - London
 
 
+### Q: What is the capital of Senegal?
+- **Correct Answer:** Dakar
+- Nouakchott
+- Conakry
+- Monrovia
+
+
 ### Q: What is the capital of Seychelles?
 - **Correct Answer:** Victoria
 - Luanda
@@ -17267,6 +18155,13 @@
 - Montgomery
 - Tallahassee
 - Raleigh
+
+
+### Q: What is the capital of the State of Washington, United States?
+- **Correct Answer:** Olympia
+- Washington D.C.
+- Seattle
+- Yukon
 
 
 ### Q: What is the capital of the U.S. state Texas?
@@ -17339,6 +18234,13 @@
 - Hs
 
 
+### Q: What is the chemical symbol for lead?
+- **Correct Answer:** Pb
+- Ld
+- Le
+- Pm
+
+
 ### Q: What is the closest planet to our solar system's sun?
 - **Correct Answer:** Mercury
 - Mars
@@ -17360,11 +18262,25 @@
 - Zorro
 
 
+### Q: What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?
+- **Correct Answer:** Coffee Lake
+- Sandy Bridge
+- Skylake
+- Broadwell
+
+
 ### Q: What is the collective noun for a group of crows?
 - **Correct Answer:** Murder
 - Pack
 - Gaggle
 - Herd
+
+
+### Q: What is the collective noun for bears?
+- **Correct Answer:** Sloth
+- Drove
+- Tribe
+- Husk
 
 
 ### Q: What is the collective noun for rats?
@@ -17507,6 +18423,13 @@
 - Hy
 
 
+### Q: What is the English title of the vaporwave track "リサフランク420 / 現代のコンピュー" by Macintosh Plus (Vektroid)?
+- **Correct Answer:** Lisa Frank 420 / Modern Computing
+- Smoke Weed 420 / Everyday
+- Make Your Move 420 / My Mind
+- It's All In Your Head 420 / Understand
+
+
 ### Q: What is the equation for the area of a sphere?
 - **Correct Answer:** (4/3)πr^3
 - 4πr^2
@@ -17626,6 +18549,13 @@
 - Heartless
 
 
+### Q: What is the first track on the Dave Matthews Band album "Before These Crowded Streets"?
+- **Correct Answer:** Pantala Naga Pampa
+- Stay (Wasting Time)
+- Rapunzel
+- Don't Drink The Water
+
+
 ### Q: What is the first weapon you acquire in Half-Life?
 - **Correct Answer:** A crowbar
 - A pistol
@@ -17729,6 +18659,13 @@
 - 4,300,400,000 years
 - 1,260,900,000 years
 - Uranium-235 is a stable isotope
+
+
+### Q: What is the hardest possible difficulty in "Deus Ex: Mankind Divided"?
+- **Correct Answer:** I Never Asked For This
+- Nightmare
+- Extreme
+- Guru
 
 
 ### Q: What is the highest belt you can get in Taekwondo?
@@ -17876,6 +18813,13 @@
 - Blue Whale
 - Redwood Tree
 - The Coral Reef
+
+
+### Q: What is the largest living species of penguin?
+- **Correct Answer:** Emperor
+- King
+- Gentoo
+- Adele
 
 
 ### Q: What is the largest Muslim country in the world?
@@ -18400,7 +19344,7 @@
 - **Correct Answer:** Polska
 - Pupcia
 - Polszka
-- Póland
+- Pó;land
 
 
 ### Q: What is the name of Rivers Cuomo's wife?
@@ -18487,11 +19431,25 @@
 - Randy
 
 
+### Q: What is the name of the 8th installment in the Fire Emblem series?
+- **Correct Answer:** The Sacred Stones
+- Blazing Sword
+- Awakening
+- Path of Radiance
+
+
 ### Q: What is the name of the adventurer you meet at the mines in Stardew Valley?
 - **Correct Answer:** Marlon
 - Marnie
 - Morris
 - Marvin
+
+
+### Q: What is the name of the AHL affiliate of the Toronto Maple Leafs?
+- **Correct Answer:** Toronto Marlies
+- Toronto Rock
+- Toronto Argonauts
+- Toronto Wolfpack
 
 
 ### Q: What is the name of the album released in 2014 by American band Maroon 5?
@@ -18506,6 +19464,13 @@
 - Absinthe
 - Rum
 - Sake
+
+
+### Q: What is the name of the alien species introduced in Shadow the Hedgehog (2005)?
+- **Correct Answer:** Black Arms
+- The Swarm
+- Black Hive
+- The Eclipse
 
 
 ### Q: What is the name of the alligator in Where's My Water?
@@ -18571,6 +19536,13 @@
 - Bursa
 
 
+### Q: What is the name of the character Nicolas Cage plays in the movie "National Treasure?"
+- **Correct Answer:** Benjamin Franklin Gates
+- Thomas Jefferson Walker
+- George Washington Swanson
+- John Quincy Beckett
+
+
 ### Q: What is the name of the child performing the Black Sacrament, in The Elder Scrolls V: Skyrim?
 - **Correct Answer:** Aventus Aretino
 - Proventus Avenicci
@@ -18597,6 +19569,13 @@
 - Meyers-Briggs effect
 - Müller-Lyer effect
 - Freud-Hall effect
+
+
+### Q: What is the name of the comic about a young boy, and a tiger who is actually a stuffed animal?
+- **Correct Answer:** Calvin and Hobbes
+- Winnie the Pooh
+- Albert and Pogo
+- Peanuts
 
 
 ### Q: What is the name of the common, gun-toting enemies of the "Oddworld" video game series?
@@ -18667,6 +19646,13 @@
 - Wires
 - Collectors
 - Tesla
+
+
+### Q: What is the name of the dog that played Toto in the 1939 film "The Wizard of Oz"?
+- **Correct Answer:** Terry
+- Tommy
+- Teddy
+- Toto
 
 
 ### Q: What is the name of the extra pedal on a manual or standard transmission car?
@@ -18760,6 +19746,13 @@
 - Hudson Bay
 
 
+### Q: What is the name of the game developer who created "Call Of Duty: Zombies"?
+- **Correct Answer:** Treyarch
+- Sledgehammer Games
+- Infinity Ward
+- Naughty Dog
+
+
 ### Q: What is the name of the gang that Ponyboy is a part of in the book, The Outsiders?
 - **Correct Answer:** The Greasers
 - The Outsiders
@@ -18802,11 +19795,25 @@
 - Malden
 
 
+### Q: What is the name of the island that "Jurassic Park" is built on?
+- **Correct Answer:** Isla Nublar
+- Isla Sorna
+- Isla Muerta
+- Isla Pena
+
+
 ### Q: What is the name of the Japanese art of folding paper into decorative shapes and figures?
 - **Correct Answer:** Origami
 - Sumi-e
 - Ukiyo-e
 - Haiku
+
+
+### Q: What is the name of the Jewish New Year?
+- **Correct Answer:** Rosh Hashanah
+- Elul
+- New Year
+- Succoss
 
 
 ### Q: What is the name of the largest planet in Kerbal Space Program?
@@ -18926,6 +19933,13 @@
 - Montenegro
 - Liechtenstein
 - Andorra
+
+
+### Q: What is the name of the peninsula containing Spain and Portugal?
+- **Correct Answer:** Iberian Peninsula
+- European Peninsula
+- Peloponnesian Peninsula
+- Scandinavian Peninsula
 
 
 ### Q: What is the name of the pirate that sings the intro to "Spongebob Squarepants"?
@@ -19271,6 +20285,13 @@
 - Pashto
 
 
+### Q: What is the oldest Disney film?
+- **Correct Answer:** Snow White and the Seven Dwarfs
+- Pinocchio
+- Dumbo
+- Fantasia
+
+
 ### Q: What is the oldest team in Major League Baseball?
 - **Correct Answer:** Atlanta Braves
 - Chicago Cubs
@@ -19439,11 +20460,25 @@
 - Steven William Rogers
 
 
+### Q: What is the real hair colour of the mainstream comic book version (Earth-616) of Daredevil?
+- **Correct Answer:** Blonde
+- Auburn
+- Brown
+- Black
+
+
 ### Q: What is the real name of "moot", founder of the imageboard 4chan?
 - **Correct Answer:** Christopher Poole
 - Mark Zuckerberg
 - Allison Harvard
 - Catie Wayne
+
+
+### Q: What is the real name of "Warhead" in the Sega Genesis game "Vectorman"?
+- **Correct Answer:** Raster
+- Peacehead
+- Vectorkid
+- Bitmap
 
 
 ### Q: What is the real name of American rapper Eminem, also known as Slim Shady?
@@ -19824,6 +20859,13 @@
 - Lays
 
 
+### Q: What is the surname of the character Daryl in AMC's show The Walking Dead?
+- **Correct Answer:** Dixon
+- Grimes
+- Dickinson
+- Dicketson
+
+
 ### Q: What is the Swedish word for "window"?
 - **Correct Answer:** Fönster
 - Hål
@@ -20011,6 +21053,13 @@
 - LB&SCR E2
 - LB&SCR J1
 - LB&SCR D1
+
+
+### Q: What language does Node.js use?
+- **Correct Answer:** JavaScript
+- Java
+- Java Source
+- Joomla Source Code
 
 
 ### Q: What Latin phrase roughly translates to "seize the day"?
@@ -20321,6 +21370,13 @@
 - Yosemite National Park
 
 
+### Q: What nucleotide pairs with guanine?
+- **Correct Answer:** Cytosine
+- Thymine
+- Adenine
+- Uracil
+
+
 ### Q: What number does the Roman numeral "D" stand for?
 - **Correct Answer:** 500
 - 100
@@ -20361,6 +21417,13 @@
 - Nuclei
 - Lysosomes
 - Mitochondria
+
+
+### Q: What otherworldly land does Thor come from?
+- **Correct Answer:** Asgard
+- Midgard
+- Jotunheim
+- Sovengarde
 
 
 ### Q: What part of an automobile engine uses lobes to open and close intake and exhaust valves, and allows an air/fuel mixture into the engine?
@@ -20438,6 +21501,13 @@
 - Invisibility
 - Telepathy
 - Super Strength
+
+
+### Q: What prime number comes next after 19?
+- **Correct Answer:** 23
+- 25
+- 21
+- 27
 
 
 ### Q: What produces the green colour of most plant leaves?
@@ -20536,6 +21606,13 @@
 - Let's Stay Together
 - What's Love Got To Do With It
 - I Don't Wanna Lose You
+
+
+### Q: What song includes the words "Numa Numa" which was subject to a Viral Video in 2004?
+- **Correct Answer:** Dragostea Din Tei
+- Despacito
+- Gangnam Style
+- Asereje
 
 
 ### Q: What song is played during the ending credits of Guitar Hero: World Tour?
@@ -20727,6 +21804,13 @@
 - Family Ties
 
 
+### Q: What TV show is about a grandfather dragging his grandson around on adventures?
+- **Correct Answer:** Rick & Morty
+- Family Guy
+- South Park
+- American Dad
+
+
 ### Q: What two characters from the game Undertale are never in a relationship or not related?
 - **Correct Answer:** Frisk & Chara
 - Sans & Papyrus
@@ -20804,11 +21888,25 @@
 - Simulation
 
 
+### Q: What type of Pokémon is Charizard?
+- **Correct Answer:** Fire/Flying
+- Fire
+- Dragon
+- Fire/Dragon
+
+
 ### Q: What type of sound chip does the Super Nintendo Entertainment System (SNES) have?
 - **Correct Answer:** ADPCM Sampler
 - FM Synthesizer
 - Programmable Sound Generator (PSG)
 - PCM Sampler
+
+
+### Q: What UK Train does NOT go over 125MPH?
+- **Correct Answer:** Sprinter
+- Class 43
+- Javelin
+- Pendolino
 
 
 ### Q: What Ultimate does Makoto Naegi, protagonist of Danganronpa: Trigger Happy Havoc, have? 
@@ -20830,6 +21928,13 @@
 - PG-117
 - Dacia
 - Buggy
+
+
+### Q: What video game company developed the 2004 racing game "Burnout 3: Takedown"?
+- **Correct Answer:** Criterion Games
+- EA Black Box
+- Codemasters
+- Rockstar Games
 
 
 ### Q: What video game engine does the videogame Quake 2 run in?
@@ -20914,6 +22019,13 @@
 - Oops!... I Did It Again
 - (You Drive Me) Crazy
 - Toxic
+
+
+### Q: What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?
+- **Correct Answer:** Groovy.
+- Gnarly.
+- Perfect.
+- Nice.
 
 
 ### Q: What was Daft Punk's first studio album?
@@ -21112,6 +22224,13 @@
 -  Botswana, Africa
 
 
+### Q: What was the bloodiest single-day battle during the American Civil War?
+- **Correct Answer:** The Battle of Antietam
+- The Siege of Vicksburg
+- The Battle of Gettysburg
+- The Battles of Chancellorsville
+
+
 ### Q: What was the callsign of Commander William Adama in Battlestar Galactica (2004)?
 - **Correct Answer:** Husker
 - Starbuck
@@ -21138,6 +22257,13 @@
 - Category 1
 - Category 4
 - Category 2
+
+
+### Q: What was the cause of death for Freddie Mercury?
+- **Correct Answer:** Pneumonia
+- Stomach Cancer
+- HIV
+- Brain Hemorrhage
 
 
 ### Q: What was the cause of Marilyn Monroes suicide?
@@ -21287,6 +22413,13 @@
 - Victoria Line
 
 
+### Q: What was the first feature-length computer-animated movie?
+- **Correct Answer:** Toy Story
+- Tron
+- Lion king
+- 101 Dalmatians
+
+
 ### Q: What was the first game ever released that ran on the Source engine?
 - **Correct Answer:** Counter-Strike: Source
 - Half-Life 2
@@ -21418,6 +22551,13 @@
 - Tucker
 - Ford
 - Hudson
+
+
+### Q: What was the first video game in the Batman "Arkham" series?
+- **Correct Answer:** Arkham Asylum
+- Arkham Knight
+- Arkham City
+- Arkham Origins
 
 
 ### Q: What was the first weapon pack for "PAYDAY 2"?
@@ -21602,6 +22742,13 @@
 - Ghost
 
 
+### Q: What was the name of the cancelled sequel of Team Fortress?
+- **Correct Answer:** Team Fortress 2: Brotherhood of Arms
+- Team Fortress 2: Desert Mercenaries
+- Team Fortress 2: Operation Gear Grinder
+- Team Fortress 2: Return to Classic
+
+
 ### Q: What was the name of the chemical that was dropped on Vietnam during the Vietnam war?
 - **Correct Answer:** Agent Orange
 - Phosgene
@@ -21621,6 +22768,13 @@
 - The Fear Bomb
 - The Fearburst
 - Cloud Dispersal System
+
+
+### Q: What was the name of the Ethiopian Wolf before they knew it was related to wolves?
+- **Correct Answer:** Simien Jackel
+- Ethiopian Coyote
+- Amharic Fox
+- Canis Simiensis
 
 
 ### Q: What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?
@@ -21833,6 +22987,13 @@
 - Trojan Horse
 
 
+### Q: What was the nickname of the original model for Half-Life's protagonist Gordon Freeman?
+- **Correct Answer:** Ivan the Space Biker
+- Gordon the Space Biker
+- Ivan the Alien Biker
+- Gordon the Alien Biker
+
+
 ### Q: What was the number on Gerald's shirt in "Hey Arnold!"?
 - **Correct Answer:** 33
 - 88
@@ -21845,6 +23006,13 @@
 - Frank
 - Pound sterling
 - Reichtoken
+
+
+### Q: What was the original name of  "Minecraft"?
+- **Correct Answer:** Cave Game
+- Minecraft: Order of the Stone
+- Dig And Build
+- Infiniminer
 
 
 ### Q: What was the original name of Crash Bandicoot?
@@ -21922,6 +23090,13 @@
 - Flashing Images
 - Jynx
 - Strong Violence
+
+
+### Q: What was the release date of "Grand Theft Auto IV"?
+- **Correct Answer:** April 29, 2008
+- May 21, 2009
+- June 22, 2010
+- July 28, 2008
 
 
 ### Q: What was the release date of the first episode of "The Powerpuff Girls"?
@@ -22037,7 +23212,7 @@
 
 
 ### Q: What was the world's first video game?
-- **Correct Answer:** Draughts
+- **Correct Answer:** Tennis for Two
 - Spacewar!
 - Pong
 - Space Travel
@@ -22741,13 +23916,6 @@
 - 1799
 
 
-### Q: When did the French Revolution begin?
-- **Correct Answer:** May 05 1789
-- April 12 1789
-- April 05 1789
-- May 06 1799
-
-
 ### Q: When did the last episode of "Futurama" air before returning in 2023?
 - **Correct Answer:** September 4, 2013
 - December 25, 2010
@@ -23138,6 +24306,13 @@
 - July 18, 2004
 
 
+### Q: When was the first episode of Soul Eater released?
+- **Correct Answer:** 2008
+- 2003
+- 2005
+- 2011
+
+
 ### Q: When was the first mammal successfully cloned?
 - **Correct Answer:** 1996
 - 2009
@@ -23306,6 +24481,13 @@
 - 2006
 
 
+### Q: When was WhatsApp founded?
+- **Correct Answer:** 2009
+- 2007
+- 2012
+- 2010
+
+
 ### Q: When you cry in space, your tears stick to your face.
 - **Correct Answer:** True
 - False
@@ -23437,6 +24619,13 @@
 - Throat
 
 
+### Q: Where is Apple Inc. headquartered?
+- **Correct Answer:** Cupertino, California
+- Redwood City, California
+- Redmond, Washington
+- Santa Monica, CA
+
+
 ### Q: Where is Fort Marlborough located?
 - **Correct Answer:** Bengkulu
 - Singapore
@@ -23491,6 +24680,13 @@
 - Arm
 - Head
 - Torso
+
+
+### Q: Where is the train station "Llanfair pwllgwyngyll gogery chwyrn drobwll llan tysilio gogo goch"?
+- **Correct Answer:** Wales
+- Moldova
+- Czech Republic
+- Denmark
 
 
 ### Q: Where is the Volga River?
@@ -23584,6 +24780,13 @@
 - Nuketown
 
 
+### Q: Which "Fallout: New Vegas" quest is NOT named after a real-life song?
+- **Correct Answer:** They Went That-a-Way
+- Come Fly With Me
+- Ain't That a Kick in the Head
+- Ring-a-Ding Ding
+
+
 ### Q: Which "Green Arrow" sidekick commonly wears a baseball cap?
 - **Correct Answer:** Roy Harper
 - Black Canary
@@ -23610,6 +24813,20 @@
 - Glenn Quagmire
 - Joe Swanson
 - The Greased-up Deaf Guy
+
+
+### Q: Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?
+- **Correct Answer:** The Vikings 
+- The Long Ships
+- Prince Valiant
+- Spartacus
+
+
+### Q: Which 1994 film did Roger Ebert famously despise, saying "I hated hated hated hated hated this movie".
+- **Correct Answer:** North
+- 3 Ninjas Kick Back
+- The Santa Clause
+- Richie Rich
 
 
 ### Q: Which 80s band is fronted by singer/guitarist Robert Smith?
@@ -23680,6 +24897,13 @@
 - Macaulay Culkin
 - Mel Gibson
 - Mark Hamill
+
+
+### Q: Which actor plays the role of the main antagonist in the 2011 movie "Tower Heist?"
+- **Correct Answer:** Alan Alda
+- Eddie Murphy
+- Alec Baldwin
+- Kevin Nealon
 
 
 ### Q: Which actor portrays "Walter White" in the series "Breaking Bad"?
@@ -23904,6 +25128,13 @@
 - Sunrise
 - Xebec
 - Kyoto Animation
+
+
+### Q: Which anime did Seiji Kishi NOT direct?
+- **Correct Answer:** Another
+- Humanity Has Declined
+- Assassination Classroom
+- Danganronpa: The Animation
 
 
 ### Q: Which anime heavily features music from the genre "Eurobeat"?
@@ -24135,6 +25366,13 @@
 - Two-Face
 - Bane
 - Hush
+
+
+### Q: Which Beatle led the way across the zebra crossing on the Abbey Road album cover?
+- **Correct Answer:** John
+- Paul
+- George
+- Ringo
 
 
 ### Q: Which Beatle wrote and sang the song "Why Don't We Do It in the Road" after being inspired by seeing two monkeys copulating in the street?
@@ -24452,6 +25690,13 @@
 - A.C. Slater
 
 
+### Q: Which character, in the game "Morenatsu", has the most possible endings to their route, at a total of four different endings?
+- **Correct Answer:** Shin Kuroi
+- Kouya Aotsuki
+- Soutarou Touno
+- Torahiko Ooshima
+
+
 ### Q: Which chemical element has the lowest boiling point?
 - **Correct Answer:** Helium
 - Hydrogen
@@ -24683,6 +25928,13 @@
 - Ensemble Studios
 
 
+### Q: Which company made the Japanese RPG "Dragon Quest"?
+- **Correct Answer:** Square Enix
+- Capcom
+- Konami
+- Blizzard
+
+
 ### Q: Which company manufactured the iconic TR-808 drum machine?
 - **Correct Answer:** Roland
 - Technics
@@ -24795,6 +26047,13 @@
 - Norway
 
 
+### Q: Which country does the power metal band "Sabaton" originate from?
+- **Correct Answer:** Sweden
+- Germany
+- United States
+- Finland
+
+
 ### Q: Which country does the YouTuber "SinowBeats" originate from?
 - **Correct Answer:** Scotland
 - England
@@ -24828,6 +26087,13 @@
 - Spain
 - England
 - Germany
+
+
+### Q: Which country had an "Orange Revolution" between 2004 and 2005?
+- **Correct Answer:** Ukraine
+- Belarus
+- Latvia
+- Lithuania
 
 
 ### Q: Which country has the abbreviation "CH"?
@@ -25084,7 +26350,7 @@
 
 ### Q: Which director directed the movie "Pan's Labyrinth"?
 - **Correct Answer:** Guillermo Del Toro
-- Alfonso Cuarón
+- Alfonso Cuaró;n
 - Alejandro González Iñárritu
 -  Alejandro Jodorowsky
 
@@ -25600,6 +26866,13 @@
 - Munich
 
 
+### Q: Which German city is located on the River Isar?
+- **Correct Answer:** Munich
+- Berlin
+- Hamburg
+- Dortmund
+
+
 ### Q: Which German field marshal was known as the `Desert Fox`?
 - **Correct Answer:** Erwin Rommel
 - Ernst Busch
@@ -25696,6 +26969,13 @@
 - The Evil Dead
 - Saw
 - Alien
+
+
+### Q: Which iconic album cover features the pulsar waves of CP 1919 placed in the center of the cover?
+- **Correct Answer:** Unknown Pleasures
+- The Dark Side of the Moon
+- London Calling
+- The Velvet Underground & Nico
 
 
 ### Q: Which iconic character is featured in movies such as "The Enforcer", "Sudden Impact", and "The Dead Pool"?
@@ -25894,6 +27174,13 @@
 - Spratly Islands
 
 
+### Q: Which issue of the "Sonic the Hedgehog" comic did Scourge the Hedgehog make his first appearance?
+- **Correct Answer:** Sonic the Hedgehog #11
+- Sonic Universe #32
+- Sonic the Hedgehog #161
+- Sonic the Hedgehog #47
+
+
 ### Q: Which Italian automobile manufacturer gained majority control of U.S. automobile manufacturer Chrysler in 2011?
 - **Correct Answer:** Fiat
 - Maserati
@@ -25920,6 +27207,13 @@
 - Skirt
 - Dress
 - Rhobes
+
+
+### Q: Which James Bond film had the theme song written and performed by English singer-songwriter Adele?
+- **Correct Answer:** Skyfall
+- Casino Royale
+- Quantum Solace
+- Spectre
 
 
 ### Q: Which Japanese company is the world's largest manufacturer of motorcycles?
@@ -26027,6 +27321,20 @@
 - Argumentum ad populum
 
 
+### Q: Which Louis was known as 'The Sun King of France'?
+- **Correct Answer:** Louis XIV
+- Louis XIII
+- Louis XV
+- Louis XVI
+
+
+### Q: Which lyric is about Red Hot Chili Peppers frontman Anthony Kiedis?
+- **Correct Answer:** "A rainy Lithuanian / Is dancing as an Indian"
+- "Fly away on, my zephyr / I feel it more than ever"
+- "And I liked the dimple in your chin / Your pale blue eyes"
+- "You used to be so warm and affectionate...but now you're quick to get into your regret"
+
+
 ### Q: Which M83 album is the song "Midnight City" featured in?
 - **Correct Answer:** Hurry Up, We're Dreaming
 - Saturdays = Youth
@@ -26039,6 +27347,13 @@
 - HSBC
 - Barclays
 - Lloyds
+
+
+### Q: Which major extinction event was caused by an asteroid collision and eliminated the majority of non-avian dinosaurs?
+- **Correct Answer:** Cretaceous-Paleogene
+- Triassic–Jurassic
+- Permian–Triassic
+- Ordovician–Silurian
 
 
 ### Q: Which male player won the gold medal of table tennis singles in 2016 Olympics Games?
@@ -26067,6 +27382,13 @@
 - Cyclops
 - Iceman
 - Daredevil
+
+
+### Q: Which mathematician refused the Fields Medal?
+- **Correct Answer:** Grigori Perelman
+- Andrew Wiles
+- Terence Tao
+- Edward Witten
 
 
 ### Q: Which member of "The Beatles" narrated episodes of "Thomas the Tank Engine"?
@@ -26244,6 +27566,13 @@
 - North Manchester Express
 
 
+### Q: Which musical artist had a prominent role in the 2017 film "Kingsman: The Golden Circle"?
+- **Correct Answer:** Elton John
+- Lady Gaga
+- Rihanna
+- Justin Bieber
+
+
 ### Q: Which musical artist was NOT featured as playable avatars in the game "DJ Hero"?
 - **Correct Answer:** Dr. Dre
 - DJ Shadow
@@ -26405,6 +27734,13 @@
 - Getaway Driver
 
 
+### Q: Which ocean borders the west coast of the United States?
+- **Correct Answer:** Pacific
+- Atlantic
+- Indian
+- Arctic
+
+
 ### Q: Which Oceanian nation is known in Māori as Aotearoa?
 - **Correct Answer:** New Zealand
 - Australia
@@ -26431,6 +27767,13 @@
 - Anne Boleyn
 - Jane Seymour
 - Catherine Parr
+
+
+### Q: Which of Michael Jackson's albums sold the most copies?
+- **Correct Answer:** Thriller
+- Dangerous
+- Bad
+- Off the Wall
 
 
 ### Q: Which of the Beatles band members is barefoot on the front cover of the 'Abbey Road' album?
@@ -26592,6 +27935,13 @@
 - Call of Duty 4: Modern Warfare
 - Call of Duty: World at War
 - Call of Duty: Roads to Victory
+
+
+### Q: Which of the following car manufacturers had a war named after it?
+- **Correct Answer:** Toyota
+- Honda
+- Ford
+- Volkswagen
 
 
 ### Q: Which of the following car models has been badge-engineered (rebadged) the most?
@@ -26853,6 +28203,13 @@
 - Kiki's Delivery Service
 
 
+### Q: Which of the following films was NOT directed by Quentin Tarantino?
+- **Correct Answer:** From Dusk till Dawn
+- Jackie Brown
+- Pulp Fiction
+- Reservoir Dogs
+
+
 ### Q: Which of the following former Yugoslavian states is landlocked?
 - **Correct Answer:** Serbia
 - Bosnia and Herzegovina
@@ -26979,6 +28336,13 @@
 - Triquetrum
 
 
+### Q: Which of the following is a personal computer made by the Japanese company Fujitsu?
+- **Correct Answer:** FM-7
+- PC-9801
+- Xmillennium 
+- MSX
+
+
 ### Q: Which of the following is an album by punk rock band Anti-Flag?
 - **Correct Answer:** For Blood And Empire
 - Infinity On High
@@ -27054,6 +28418,13 @@
 - Cleaners
 - Last Man Batallion
 - Rikers
+
+
+### Q: Which of the following is not a Flintstones character?
+- **Correct Answer:** Lord Rockingham IX
+- Rockhead Slate
+- The Great Gazoo
+- Barney Rubble
 
 
 ### Q: Which of the following is NOT a god in Norse Mythology.
@@ -27154,6 +28525,13 @@
 - Animals
 
 
+### Q: Which of the following is NOT a summon in the game "South Park: The Stick of Truth"?
+- **Correct Answer:** Towelie
+- Jesus
+- Mr. Hankey
+- Mr. Slave
+
+
 ### Q: Which of the following is not a type of computer mouse?
 - **Correct Answer:** Smoothie mouse
 - Drum mouse
@@ -27243,6 +28621,13 @@
 - Alkali Metals
 - Halogens
 - Noble Gases
+
+
+### Q: Which of the following is NOT one of the main characters in Grand Theft Auto V's story mode?
+- **Correct Answer:** Tommy Vercetti
+- Michael de Santa
+- Franklin Clinton
+- Trevor Phillips
 
 
 ### Q: Which of the following is not one of the seven Millennium Prize Problems?
@@ -27462,6 +28847,13 @@
 - Lordi
 
 
+### Q: Which of the following names is the "Mega Man" Franchise known as in Japan?
+- **Correct Answer:** Rockman
+- Paperman
+- Scissorsman
+- Mega Man
+
+
 ### Q: Which of the following nations was NOT a belligerent in World War I?
 - **Correct Answer:** Denmark
 - Portugal
@@ -27558,6 +28950,13 @@
 - Lyndon Johnson
 - Chester Arthur
 - Franklin Roosevelt
+
+
+### Q: Which of the following rappers were NOT part of the hip-hop group Odd Future?
+- **Correct Answer:** Vince Staples
+- Tyler, the Creator
+- Frank Ocean
+- Mike G
 
 
 ### Q: Which of the following rings from the DC Comics' "Lantern Corps" are classified as Parasitic?
@@ -27761,6 +29160,13 @@
 - Caldari State
 - Gallente Federation
 - Minmatar Republic
+
+
+### Q: Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?
+- **Correct Answer:** Fruit Brute
+- Count Chocula
+- Franken Berry
+- Boo-Berry
 
 
 ### Q: Which of the Master levels in "Super Monkey Ball" is also used in the arcade version of the game, simply named "Monkey Ball"?
@@ -28190,6 +29596,13 @@
 - Sodium chloride
 
 
+### Q: Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?
+- **Correct Answer:** Cherry MX Blue
+- Cherry MX Black
+- Cherry MX Red
+- Cherry MX Brown
+
+
 ### Q: Which of these choices is not one of the phases of mitosis?
 - **Correct Answer:** Diplophase
 - Metaphase
@@ -28435,6 +29848,13 @@
 - Predator 2
 
 
+### Q: Which of these following weapon or equipment exists in Counter Strike but not in Counter Strike: Source?
+- **Correct Answer:** Tactical Shield
+- Molotov Cocktail
+- MP5 Navy
+- TMP
+
+
 ### Q: Which of these Fortnite emotes does NOT involve a sport in some way?
 - **Correct Answer:** Freestylin'
 - Red Card
@@ -28477,6 +29897,13 @@
 - Beyond Good & Evil
 
 
+### Q: Which of these games was NOT a Nintendo Switch launch title in the United States? 
+- **Correct Answer:** Voez
+- Just Dance 2017
+- Snipperclips
+- Fast RMX
+
+
 ### Q: Which of these games was NOT developed by Markus Persson?
 - **Correct Answer:** Dwarf Fortress
 - Minecraft
@@ -28517,6 +29944,13 @@
 - Hindi
 - Punjabi
 - Urdu
+
+
+### Q: Which of these is a colony of polyps and not a jellyfish?
+- **Correct Answer:** Portuguese Man-of-War
+- Sea Wasp
+- Irukandji
+- Sea Nettle
 
 
 ### Q: Which of these is a semiconductor amplifying device?
@@ -28594,6 +30028,13 @@
 - Riyadh
 - Mecca
 - Medina
+
+
+### Q: Which of these is NOT a Disney cartoon character?
+- **Correct Answer:** Daffy Duck
+- Donald Duck
+- Daisy Duck
+- Scrooge McDuck
 
 
 ### Q: Which of these is not a DLC vehicle in "Mario Kart 8"?
@@ -28706,6 +30147,13 @@
 - The Bullet
 - The Robot
 - The Cultist
+
+
+### Q: Which of these is NOT a playable character in "Left 4 Dead"?
+- **Correct Answer:** Nick
+- Louis
+- Zoey
+- Bill
 
 
 ### Q: Which of these is NOT a playable character in the 2016 video game Overwatch?
@@ -29135,6 +30583,13 @@
 - Vancouver Canucks
 
 
+### Q: Which of these Nickelodeon game shows aired first?
+- **Correct Answer:** Double Dare
+- Nick Arcade
+- Finders Keepers
+- Nickelodeon Guts
+
+
 ### Q: Which of these Nicktoons were NOT originally a short on Oh Yeah! Cartoons before becoming their own series?
 - **Correct Answer:** Danny Phantom
 - ChalkZone
@@ -29170,6 +30625,13 @@
 - The Lacemaker
 
 
+### Q: Which of these people is NOT a part of the Internet comedy group Mega64?
+- **Correct Answer:** Jon Jafari
+- Rocco Botte
+- Derrick Acosta
+- Shawn Chatfield
+
+
 ### Q: Which of these people was NOT a founder of Apple Inc?
 - **Correct Answer:** Jonathan Ive
 - Steve Jobs
@@ -29196,6 +30658,13 @@
 - Salazzle
 - Mandibuzz
 - Illumise
+
+
+### Q: Which of these Pokémon cannot learn Surf?
+- **Correct Answer:** Arbok
+- Linoone
+- Tauros
+- Nidoking
 
 
 ### Q: Which of these positions did the astronomer and physicist Isaac Newton not hold?
@@ -29373,6 +30842,13 @@
 - Boston Bruins
 
 
+### Q: Which of these television shows makes everyone look under their chair?
+- **Correct Answer:** Oprah
+- Jimmy Fallon
+- Saturday Night Live
+- Larry Rubert
+
+
 ### Q: Which of these theoretical phycisists first predicted the existence of antimatter?
 - **Correct Answer:** Paul Dirac
 - Niels Bohr
@@ -29385,6 +30861,13 @@
 - Pole vault
 - Long jump
 - Shot put
+
+
+### Q: Which of these TrackMania environments was NOT in the original game?
+- **Correct Answer:** Bay
+- Desert
+- Snow
+- Rally
 
 
 ### Q: Which of these two plates are best know for forming earthquakes and tsunami's? 
@@ -29639,6 +31122,13 @@
 - Factorio
 
 
+### Q: Which one of these games wasn't released in 2016?
+- **Correct Answer:** Metal Gear Solid V
+- Tom Clancy's The Division
+- Killing Floor 2
+- Hitman
+
+
 ### Q: Which one of these is NOT a character in the video game Overwatch
 - **Correct Answer:** Garen
 - Reaper
@@ -29702,6 +31192,13 @@
 - The Monk by the Sea
 
 
+### Q: Which one of these people has been in the band ''Metallica'' in the past?
+- **Correct Answer:** Dave Mustaine
+- Kurt Cobain
+- Joey Belladonna
+- Dave Lombardo
+
+
 ### Q: Which one of these Pink Floyd albums were also a movie?
 - **Correct Answer:** The Wall
 - The Dark Side of the Moon
@@ -29714,6 +31211,13 @@
 - Du Hast
 - Benzin
 - Mein Teil
+
+
+### Q: Which one of these rappers is NOT a member of the rap group Wu-Tang Clan?
+- **Correct Answer:** Dr.Dre
+- Ol' Dirty Bastard
+- GZA
+- Method Man
 
 
 ### Q: Which one of these rulers did not belong to the Habsburg dynasty?
@@ -29798,6 +31302,13 @@
 - Reaper
 - Sonic
 - Ana
+
+
+### Q: Which painting was not made by Vincent Van Gogh?
+- **Correct Answer:** The Ninth Wave
+- Café Terrace at Night
+- Bedroom In Arles
+- Starry Night
 
 
 ### Q: Which part from the JoJo's Bizarre Adventure manga is about a horse race across America?
@@ -30213,6 +31724,13 @@
 - Joan Jett
 
 
+### Q: Which singer was featured in Jack ü (Skrillex & Diplo)'s 2015 song 'Where Are ü Now'?
+- **Correct Answer:** Justin Bieber
+- Selena Gomez
+- Ellie Goulding
+- The Weeknd
+
+
 ### Q: Which singer was featured in Swedish producer Avicii's song "Wake Me Up"?
 - **Correct Answer:** Aloe Blacc
 - John Legend
@@ -30505,6 +32023,13 @@
 - GIFU
 - Santos Dexterity
 - eRa Eternity
+
+
+### Q: Which team won the 2015-16 English Premier League?
+- **Correct Answer:** Leicester City
+- Liverpool
+- Cheslea
+- Manchester United
 
 
 ### Q: Which team won the first Overwatch League championship?
@@ -30801,6 +32326,13 @@
 - Battletoads
 
 
+### Q: Which water-type Pokémon starter was introduced in the 4th generation of the series?
+- **Correct Answer:** Piplup
+- Totodile
+- Oshawott
+- Mudkip
+
+
 ### Q: Which weapon that was cut from the game "Half Life 2" was going to replace the crowbar?
 - **Correct Answer:** Ice Axe
 - Fire Axe
@@ -31039,6 +32571,13 @@
 - Ben Leven
 
 
+### Q: Who designed the Chupa Chups logo?
+- **Correct Answer:** Salvador Dali
+- Pablo Picasso
+- Andy Warhol
+- Vincent van Gogh
+
+
 ### Q: Who developed the 2016 farming RPG "Stardew Valley"?
 - **Correct Answer:** Eric Barone
 - Daisuke Amaya
@@ -31179,11 +32718,25 @@
 - AC/DC
 
 
+### Q: Who had a 1976 hit with the song 'You Make Me Feel Like Dancing'?
+- **Correct Answer:** Leo Sayer
+- Elton John
+- Billy Joel
+- Andy Gibb
+
+
 ### Q: Who had a 1981 hit with the song "Japanese Boy"?
 - **Correct Answer:** Aneka
 - Toyah
 - Sandra
 - Madonna
+
+
+### Q: Who had a 1983 hit with the song 'Africa'?
+- **Correct Answer:** Toto
+- Foreigner
+- Steely Dan
+- Journey
 
 
 ### Q: Who had a US and UK number 1 hit in 1962 with the instrumental, 'Telstar'?
@@ -31281,7 +32834,7 @@
 - **Correct Answer:** Steve Reich
 - Wolfgang Amadeus Mozart
 - Brian Eno
-- Sigur Rós
+- Sigur Ró;s
 
 
 ### Q: Who is able to grab the survivors with his tongue in Left 4 Dead?
@@ -31303,6 +32856,13 @@
 - Clark Kent
 - Barry Allen
 - Tony Stark
+
+
+### Q: Who is believed to have been the first European to 'discover' the land of New Zealand?
+- **Correct Answer:** Abel Tasman
+- Christopher Columbus
+- Jeanne Baré
+- John Cabot 
 
 
 ### Q: Who is considered the "Father of Modern Philosophy"?
@@ -31373,6 +32933,13 @@
 - Old Man Mason
 - The Local News Team
 - Fred
+
+
+### Q: Who is Sonic's sidekick?
+- **Correct Answer:** Tails
+- Shadow
+- Amy
+- Knuckles
 
 
 ### Q: Who is Sora's Nobody in Kingdom Hearts?
@@ -31522,6 +33089,13 @@
 - Meret
 
 
+### Q: Who is the English voice actor for Sora from the Kingdom Hearts series?
+- **Correct Answer:** Haley Joel Osment
+- Kōki Uchiyama
+- Jesse McCartney
+- Miyu Irino
+
+
 ### Q: Who is the father of Icarus, who flew too close to the sun?
 - **Correct Answer:** Daedalus
 - Minos
@@ -31653,6 +33227,13 @@
 - Chris Isaak
 - Chris Wallace
 - Chris Connelly
+
+
+### Q: Who is the lead singer of the British pop rock band Coldplay?
+- **Correct Answer:** Chris Martin
+- Jonny Buckland
+- Guy Berryman
+- Will Champion
 
 
 ### Q: Who is the lead singer of The Lumineers?
@@ -32125,13 +33706,6 @@
 
 
 ### Q: Who painted the Mona Lisa?
-- **Correct Answer:** Leonardo da Vinci 
-- Pablo Picasso
--  Vincent van Gogh
-- Michelangelo
-
-
-### Q: Who painted the Mona Lisa?
 - **Correct Answer:** Leonardo da Vinci
 - Pablo Picasso
 - Claude Monet
@@ -32143,6 +33717,13 @@
 - Johannes Vermeer
 - Vincent van Gogh
 - Salvador Dali
+
+
+### Q: Who painted the Sistine Chapel?
+- **Correct Answer:** Michelangelo
+- Leonardo da Vinci
+- Pablo Picasso
+- Raphael
 
 
 ### Q: Who painted The Starry Night?
@@ -32579,6 +34160,20 @@
 - Kevin Fischer
 
 
+### Q: Who voices the infamous Citadel Station A.I known as S.H.O.D.A.N, in the System Shock games?
+- **Correct Answer:** Terri Brosius
+-  Jennifer Hale
+- Jenn Taylor
+- Lori Alan
+
+
+### Q: Who voices the main character Blu in the 2011 animated film "Rio"?
+- **Correct Answer:** Jesse Eisenberg
+- Michael Cera
+- Jonah Hill
+- Zach Galifianakis
+
+
 ### Q: Who was "Kung Fu Fighting" in 1974?
 - **Correct Answer:** Carl Douglas
 - The Bee Gees
@@ -32915,6 +34510,13 @@
 - Anne of Cleves
 
 
+### Q: Who was the guitarist in the band "The Doors"?
+- **Correct Answer:** Robby Krieger
+- Eric Clapton
+- John Densmore
+- Jimi Hendrix
+
+
 ### Q: Who was the inspiration for Cuthbert Calculus in the Tintin series?
 - **Correct Answer:** Auguste Picard
 - Jacques Piccard
@@ -32931,7 +34533,7 @@
 
 ### Q: Who was the last emperor of Mexico?
 - **Correct Answer:** Ferdinand Maximilian
-- Andrés Manuel López Obrador
+- Andrés Manuel Ló;pez Obrador
 - Napoleon III
 - Agustín de Iturbide
 
@@ -33011,6 +34613,13 @@
 - Demeter
 - Zeus
 - Athena
+
+
+### Q: Who was the only president to not be in office in Washington D.C?
+- **Correct Answer:** George Washington
+- Abraham Lincoln
+- Richard Nixon
+- Thomas Jefferson
 
 
 ### Q: Who was the only US President to be elected four times?
@@ -33158,6 +34767,13 @@
 - Falcons
 - Broncos
 - Eagles
+
+
+### Q: Who won the "Champions League" in 1999?
+- **Correct Answer:** Manchester United
+- Barcelona
+- Bayern Munich
+- Liverpool
 
 
 ### Q: Who won the 10th season of Big Brother in the United States?
@@ -33405,6 +35021,13 @@
 - Jim Carrey
 
 
+### Q: Whose 2016 presidential campaign slogan was "Make America Great Again"?
+- **Correct Answer:** Donald Trump
+- Ted Cruz
+- Marco Rubio
+- Bernie Sanders
+
+
 ### Q: Whose albums included "Back in Black" and "Ballbreaker"?
 - **Correct Answer:** AC/DC
 - Iron Maiden
@@ -33511,8 +35134,6 @@
 - Blue
 - Red
 - Green
-
-
 ### Q: You are allowed to sell your soul on eBay.
 - **Correct Answer:** False
 - True
